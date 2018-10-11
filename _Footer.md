@@ -1,0 +1,1 @@
+Update nanti akan memberikan banyak sekali koleksi kata kata mutiara yang keberadaannya terus dicari sampai tulisan ini diterbitkan hari ini
