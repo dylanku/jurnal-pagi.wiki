@@ -1,0 +1,1 @@
+Barangkali memang dibutuhkan beberapa sentuhan ajaib dalam keseharian kita, sehingga mampu menghadirkan indahnya [kata kata romantis](https://github.com/dylanku/jurnal-pagi/wiki/Mutiara-Paling-Bijak) bagi yang disayangi. Dengan tidak mengesampingkan tingkah laku yang baik, terkadang kata kata sanjungan mampu memberi efek yang tak pernah dibayangkan sebelumnya.
