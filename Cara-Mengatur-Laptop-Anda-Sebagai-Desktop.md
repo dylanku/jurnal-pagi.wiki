@@ -43,5 +43,3 @@ Setelah Anda mengikuti semua langkah ini, colokkan keyboard dan mouse eksternal 
 Yang menyenangkan adalah ketika Anda perlu membawa atau memindahkan laptop, anda cukup dengan mencabut saja monitor, keyboard, dan mouse dan beres. Ketika Anda membutuhkan layar desktop seperti semula, anda hanya cukup mencolokkan semua kabel dan sambungan tadi seperti diawal tanpa harus melakukan setting-setting lagi.
 
 Ini adalah ide bagus untuk orang-orang yang ingin menghemat ruang di meja mereka tetapi masih suka memiliki layar yang lebih besar dan sebuah keyboard yang nyaman. Semoga ini membantu Anda menghemat ruang dan memaksimalkan laptop Anda.
-
-Referensi gambar: https://www.deminasi.com/
